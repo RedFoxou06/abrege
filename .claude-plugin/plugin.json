@@ -2,6 +2,7 @@
   "name": "abrege-frere",
   "displayName": "Abrège frère",
   "version": "1.0.0",
+  "icon": "./.claude-plugin/icon.png",
   "description": "Résume le dernier message de Claude en 15 lignes maximum, en gardant les points clés et les commandes importantes.",
   "author": {
     "name": "Nathan Fraysse"
