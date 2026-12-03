@@ -1,0 +1,13 @@
+# Réglages locaux de Claude Code (propres à chaque machine)
+.claude/settings.local.json
+
+# Systèmes d'exploitation
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*~
