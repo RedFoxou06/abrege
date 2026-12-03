@@ -9,6 +9,7 @@
   },
   "homepage": "https://github.com/RedFoxou06/abrege_frere",
   "repository": "https://github.com/RedFoxou06/abrege_frere",
+  "supportUrl": "https://github.com/RedFoxou06/abrege_frere/issues",
   "license": "MIT",
   "keywords": ["résumé", "summary", "tldr", "abrégé", "français"]
 }
