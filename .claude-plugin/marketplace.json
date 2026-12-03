@@ -1,13 +1,13 @@
 {
-  "name": "abrege-frere-marketplace",
+  "name": "abrege-marketplace",
   "owner": {
     "name": "Nathan Fraysse"
   },
   "plugins": [
     {
-      "name": "abrege-frere",
+      "name": "abrege",
       "source": "./",
-      "description": "Résume le dernier message de Claude en 15 lignes maximum, en gardant les points clés et les commandes importantes."
+      "description": "Résume en 15 lignes maximum le dernier message de Claude, ou un texte passé en paramètre, en gardant les points clés et les commandes importantes."
     }
   ]
 }
