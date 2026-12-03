@@ -1,6 +1,6 @@
 ---
 name: abrege-frere
-description: Résume le dernier message de Claude en 15 lignes maximum, en gardant les points clés et les commandes importantes. À utiliser quand l'utilisateur tape /abrege-frere ou demande de résumer la réponse précédente.
+description: Résume le dernier message de Claude en 15 lignes maximum, en gardant les points clés et les commandes importantes.
 disable-model-invocation: true
 ---
 

@@ -20,10 +20,10 @@ Ou, sans plugin, copie le dossier `skills/abrege-frere` dans `~/.claude/skills/`
 Après une réponse de Claude, tape la commande du skill :
 
 ```
-/abrege-frere
+/abrege-frere:abrege-frere
 ```
 
-Installé comme plugin, le skill est préfixé par le nom du plugin : `/abrege-frere:abrege-frere`.
+Si tu as copié le skill à la main dans `~/.claude/skills/` au lieu d'installer le plugin, la commande est simplement `/abrege-frere`.
 
 Le skill ne se déclenche que lorsque tu le lances toi-même : Claude ne l'appelle jamais de sa propre initiative.
 
