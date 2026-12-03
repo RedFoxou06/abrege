@@ -1,31 +1,36 @@
-# abrege-frere
+# Abrège frère
 
-Skill Claude Code qui résume le dernier message de Claude en 15 lignes maximum, en gardant les points clés et les commandes importantes.
+Plugin Claude Code qui ajoute un skill pour résumer le dernier message de Claude en 15 lignes maximum. Le résumé garde les points clés (conclusions, décisions, résultats, erreurs, étapes à suivre), recopie telles quelles les commandes importantes et conserve les chemins de fichiers et les chiffres qui comptent. Il est écrit dans la langue du message d'origine, sans rien inventer.
+
+Pratique quand Claude vient de répondre par un long pavé et que tu veux juste l'essentiel.
 
 ## Installation
 
-Copie le dossier `abrege-frere` dans le dossier des skills de Claude Code.
+Depuis la marketplace de ce dépôt :
 
-Pour tous tes projets (Windows, PowerShell) :
-
-```powershell
-Copy-Item -Recurse abrege-frere "$env:USERPROFILE\.claude\skills\"
+```
+/plugin marketplace add RedFoxou06/abrege_frere
+/plugin install abrege-frere@abrege-frere-marketplace
 ```
 
-Pour tous tes projets (macOS / Linux) :
-
-```bash
-cp -r abrege-frere ~/.claude/skills/
-```
-
-Pour un seul projet : copie-le dans `.claude/skills/` à la racine du projet.
+Ou, sans plugin, copie le dossier `skills/abrege-frere` dans `~/.claude/skills/` (tous tes projets) ou dans `.claude/skills/` d'un projet.
 
 ## Utilisation
 
-Après une réponse de Claude trop longue, tape :
+Après une réponse de Claude, tape la commande du skill :
 
 ```
 /abrege-frere
 ```
 
-Le skill ne se déclenche que si tu le tapes toi-même (`disable-model-invocation: true`).
+Installé comme plugin, le skill est préfixé par le nom du plugin : `/abrege-frere:abrege-frere`.
+
+Le skill ne se déclenche que lorsque tu le lances toi-même : Claude ne l'appelle jamais de sa propre initiative.
+
+## Données et confidentialité
+
+Le skill se compose uniquement d'instructions en texte. Il n'utilise aucun outil, aucun serveur MCP, aucun hook et aucun script. Il ne lit aucun fichier, n'envoie aucune donnée vers un service externe et ne conserve rien : il travaille seulement sur la conversation en cours, déjà présente dans le contexte de Claude.
+
+## Licence
+
+MIT, voir [LICENSE](LICENSE).

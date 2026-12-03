@@ -1,0 +1,13 @@
+{
+  "name": "abrege-frere",
+  "displayName": "Abrège frère",
+  "version": "1.0.0",
+  "description": "Résume le dernier message de Claude en 15 lignes maximum, en gardant les points clés et les commandes importantes.",
+  "author": {
+    "name": "Nathan Fraysse"
+  },
+  "homepage": "https://github.com/RedFoxou06/abrege_frere",
+  "repository": "https://github.com/RedFoxou06/abrege_frere",
+  "license": "MIT",
+  "keywords": ["résumé", "summary", "tldr", "abrégé", "français"]
+}
